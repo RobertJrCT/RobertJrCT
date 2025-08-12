@@ -23,7 +23,7 @@ Here are some ideas to get you started:
 </h3>
 
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=Systems%20Engineer;Web%20Developer;Always%20learning%20new%20things;Feel%20free%20to%20look%20around%20%F0%9F%91%80;Reach%20out%20if%20you%20need%20help!%20%F0%9F%92%AC&;ACfont=Fira%20Code&center=true&width=440&height=45"></a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=Systems%20Engineer;Web%20Developer;Always%20learning%20new%20things;Committed%20to%20constant%20improvement&;ACfont=Fira%20Code&center=true&width=440&height=45"></a>
 </p>
 
 <p align="center">
@@ -31,10 +31,12 @@ Here are some ideas to get you started:
 </p>
 
 ---
+<img align="right" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExODBlajNiZTcxN3NlYTUwYTI0a2x4ZW8xNzVxaXY1MHVwZHJqZzA0cSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/JqmupuTVZYaQX5s094/giphy.gif" width = 300px>
 
 - 👨‍💻 As a systems engineer and passionate programmer, I am constantly learning and exploring new technologies to improve my skills as a developer.
-- 💬 Ask me about my experience with 
-- 🌱 I’m diving deeper into
+- 💬 I believe that good teamwork and effective communication are essential to achieving the best results in any project.
+- 🔭 I’m currently working on building interactive and dynamic web applications with Vue.js, focusing on optimizing user experiences and efficient state management.
+- 🌱 I’m currently learning Vue.js to deepen my front-end development skills, exploring&nbsp; advanced concepts like Vuex, Vue Router, and component-based architecture.
 
 ## 🛠 &nbsp;Tech Stack
 
@@ -69,3 +71,20 @@ Here are some ideas to get you started:
 ![Postman](https://img.shields.io/badge/Postman-%23FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white)
 ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white)
+
+## 📊 Profile Statistics
+
+ <div align=center>
+
+![](https://github-readme-stats.vercel.app/api?username=RobertJrCT&theme=algolia&show_icons=true&count_private=true&bg_color=1e2b3c&border_color=B2E0FF&icon_color=95ccff&border_radius=20&include_all_commits=true&rank_icon=percentile)
+<br>
+
+</div>
+
+### 📊 Most Used Language
+
+ <div align=center>
+  
+[![](https://github-readme-stats.vercel.app/api/top-langs?username=RobertJrCT&show_icons=true&locale=en&layout=compact&theme=radical)]()  
+  
+ </div>
