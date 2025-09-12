@@ -33,7 +33,7 @@ Here are some ideas to get you started:
 ---
 <img align="right" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExODBlajNiZTcxN3NlYTUwYTI0a2x4ZW8xNzVxaXY1MHVwZHJqZzA0cSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/JqmupuTVZYaQX5s094/giphy.gif" width = 300px>
 
-- 👨‍💻 As a systems engineer and enthusiastic programmer, I am constantly learning and exploring new technologies to improve my skills as a developer.
+- 👨‍💻 As a systems engineer and enthusiastic programmer, I'm constantly learning and exploring new technologies to improve my skills as a developer.
 - 💬 I believe that good teamwork and effective communication are essential to achieving the best results in any project.
 - 🔭 I’m currently working on a hotel management web app built with Filament, focusing on developing intuitive administration interfaces and efficient data management.
 - 🌱 I’m currently learning Vue.js to deepen my front-end development skills, exploring&nbsp; advanced concepts like Vuex, Vue Router, and component-based architecture.
