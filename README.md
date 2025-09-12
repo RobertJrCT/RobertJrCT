@@ -35,15 +35,15 @@ Here are some ideas to get you started:
 
 - 👨‍💻 As a systems engineer and passionate programmer, I am constantly learning and exploring new technologies to improve my skills as a developer.
 - 💬 I believe that good teamwork and effective communication are essential to achieving the best results in any project.
-- 🔭 I’m currently working on building interactive and dynamic web applications with Vue.js, focusing on optimizing user experiences and efficient state management.
+- 🔭 I’m currently working on a hotel management web app built with Filament, focusing on developing intuitive administration interfaces and efficient data management.
 - 🌱 I’m currently learning Vue.js to deepen my front-end development skills, exploring&nbsp; advanced concepts like Vuex, Vue Router, and component-based architecture.
 
 ## 🛠 &nbsp;Tech Stack
 
 #### 🔧 Languages
 
+<!-- ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) -->
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
@@ -53,8 +53,8 @@ Here are some ideas to get you started:
 
 #### 🖥️ Frameworks
 
-![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
 ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
 ![Filament](https://img.shields.io/badge/Filament-FFAA00?style=for-the-badge&logoColor=%23000000)
 
 #### 📚 Libraries
@@ -70,8 +70,8 @@ Here are some ideas to get you started:
 ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-%23FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white)
 ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white)
-
+<!-- ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white) -->
+<!--
 ## 📊 Profile Statistics
 
  <div align=center>
@@ -80,8 +80,8 @@ Here are some ideas to get you started:
 <br>
 
 </div>
-
-### 📊 Most Used Language
+-->
+## 📊 Most Used Language
 
  <div align=center>
   
